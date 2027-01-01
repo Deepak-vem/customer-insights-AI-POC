@@ -305,3 +305,7 @@ as sample data.
 ## License
 
 [MIT](LICENSE).
+
+## Live demo
+
+https://customer-insights-deepak-vem.streamlit.app/
