@@ -1,0 +1,4 @@
+# Development / test dependencies (runtime deps are in requirements.txt).
+# The test suite itself only needs pytest: core logic is stdlib-only and the
+# tests run offline with sample data, no API keys required.
+pytest>=8.0

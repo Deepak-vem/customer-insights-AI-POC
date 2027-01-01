@@ -1,0 +1,67 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files
+data/*.csv
+data/*.json
+!data/.gitkeep
+
+# Output files
+outputs/*.csv
+outputs/*.json
+outputs/*.txt
+outputs/*.html
+!outputs/.gitkeep
+
+# Model files
+ml_models/saved_models/*.joblib
+ml_models/saved_models/*.pkl
+!ml_models/saved_models/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables — never commit real secrets.
+# `.env.example` (placeholders only) is the one exception.
+.env
+.env.*
+!.env.example
+
+# Locally generated data / reports (regenerable, may contain scraped content)
+data/
+outputs/
