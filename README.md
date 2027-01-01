@@ -140,7 +140,7 @@ Generated files land in `data/` and `outputs/` (both git-ignored).
 ### macOS / Linux
 
 ```bash
-git clone <your-fork-or-copy-of-this-repo>
+git clone https://github.com/Deepak-vem/customer-insights-AI-POC.git
 cd customer-insights-AI-POC
 
 python3 -m venv .venv
@@ -153,7 +153,7 @@ cp .env.example .env   # optional; only needed for AI features
 ### Windows (PowerShell)
 
 ```powershell
-git clone <your-fork-or-copy-of-this-repo>
+git clone https://github.com/Deepak-vem/customer-insights-AI-POC.git
 cd customer-insights-AI-POC
 
 py -m venv .venv
